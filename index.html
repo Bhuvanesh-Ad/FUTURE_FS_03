@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spice Garden — Premium Indian cuisine with authentic flavors, elegant ambiance, and unforgettable dining experiences.">
+  <title>Spice Garden | Fine Indian Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Spice <em>Garden</em></span>
+      </a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="navbar__nav" id="navMenu">
+        <ul class="navbar__list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary navbar__cta">Reserve a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero__overlay"></div>
+    <div class="hero__content container">
+      <p class="hero__tagline reveal">Authentic Indian Cuisine</p>
+      <h1 class="hero__title reveal">Where Every Dish<br>Tells a <em>Story</em></h1>
+      <p class="hero__subtitle reveal">Experience the rich tapestry of spices, tradition, and culinary artistry at Spice Garden — your destination for premium Indian dining.</p>
+      <div class="hero__actions reveal">
+        <a href="#menu" class="btn btn--primary">Explore Menu</a>
+        <a href="#contact" class="btn btn--outline">Book a Table</a>
+      </div>
+      <div class="hero__stats reveal">
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="15">0</span>
+          <span class="hero__stat-label">Years of Excellence</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="120">0</span>
+          <span class="hero__stat-label">Signature Dishes</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="4.9">0</span>
+          <span class="hero__stat-label">Guest Rating</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__images reveal-left">
+          <div class="about__img about__img--main">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80" alt="Chef preparing Indian cuisine">
+          </div>
+          <div class="about__img about__img--secondary">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&q=80" alt="Elegant restaurant interior">
+          </div>
+          <div class="about__badge">
+            <span class="about__badge-number">15+</span>
+            <span class="about__badge-text">Years Serving<br>Our Community</span>
+          </div>
+        </div>
+        <div class="about__content reveal-right">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">A Legacy of <em>Flavor</em> &amp; Hospitality</h2>
+          <p class="about__text">Founded in 2010, Spice Garden began as a small family kitchen with a big dream — to bring the authentic taste of India to our neighborhood. Today, we are proud to be one of the region's most beloved fine-dining destinations.</p>
+          <p class="about__text">Our chefs blend time-honored recipes passed down through generations with modern culinary techniques, sourcing the finest spices directly from India's spice markets.</p>
+          <ul class="about__features">
+            <li>
+              <span class="about__feature-icon">✦</span>
+              <div>
+                <strong>Farm-to-Table Ingredients</strong>
+                <p>Fresh, locally sourced produce paired with imported spices</p>
+              </div>
+            </li>
+            <li>
+              <span class="about__feature-icon">✦</span>
+              <div>
+                <strong>Award-Winning Chefs</strong>
+                <p>Led by Chef Raj Mehta, trained in Delhi &amp; Mumbai</p>
+              </div>
+            </li>
+            <li>
+              <span class="about__feature-icon">✦</span>
+              <div>
+                <strong>Private Dining Available</strong>
+                <p>Intimate spaces for celebrations and corporate events</p>
+              </div>
+            </li>
+          </ul>
+          <a href="#menu" class="btn btn--primary">View Our Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu section section--dark" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Culinary Delights</span>
+        <h2 class="section-title">Our Signature <em>Menu</em></h2>
+        <p class="section-desc">Crafted with passion, served with pride. Explore our chef's curated selection of authentic Indian favorites.</p>
+      </div>
+
+      <div class="menu__filters reveal">
+        <button class="menu__filter active" data-filter="all">All</button>
+        <button class="menu__filter" data-filter="starters">Starters</button>
+        <button class="menu__filter" data-filter="mains">Main Course</button>
+        <button class="menu__filter" data-filter="desserts">Desserts</button>
+        <button class="menu__filter" data-filter="drinks">Beverages</button>
+      </div>
+
+      <div class="menu__grid">
+        <article class="menu-card reveal" data-category="starters">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Samosas">
+            <span class="menu-card__badge">Popular</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Crispy Samosas</h3>
+            <p class="menu-card__desc">Golden pastry filled with spiced potatoes, peas &amp; aromatic herbs</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$8.99</span>
+              <span class="menu-card__spice">🌶 Mild</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="starters">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500&q=80" alt="Tandoori Chicken">
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Tandoori Chicken</h3>
+            <p class="menu-card__desc">Marinated in yogurt &amp; spices, roasted in our clay tandoor oven</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$14.99</span>
+              <span class="menu-card__spice">🌶🌶 Medium</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="mains">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Butter Chicken">
+            <span class="menu-card__badge">Chef's Pick</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Butter Chicken</h3>
+            <p class="menu-card__desc">Tender chicken in a rich, creamy tomato-butter sauce with fenugreek</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$18.99</span>
+              <span class="menu-card__spice">🌶 Mild</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="mains">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1563379091339-03246963d51a?w=500&q=80" alt="Lamb Biryani">
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Hyderabadi Biryani</h3>
+            <p class="menu-card__desc">Fragrant basmati rice layered with slow-cooked lamb &amp; saffron</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$22.99</span>
+              <span class="menu-card__spice">🌶🌶 Medium</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="mains">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80" alt="Palak Paneer">
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Palak Paneer</h3>
+            <p class="menu-card__desc">Fresh cottage cheese in a velvety spinach gravy with garlic &amp; ginger</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$15.99</span>
+              <span class="menu-card__spice">🌶 Mild</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="desserts">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=80" alt="Gulab Jamun">
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Gulab Jamun</h3>
+            <p class="menu-card__desc">Soft milk dumplings soaked in rose-scented sugar syrup</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$7.99</span>
+              <span class="menu-card__spice">Sweet</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="desserts">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80" alt="Kulfi">
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Pistachio Kulfi</h3>
+            <p class="menu-card__desc">Traditional Indian ice cream with cardamom &amp; crushed pistachios</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$6.99</span>
+              <span class="menu-card__spice">Sweet</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="drinks">
+          <div class="menu-card__img">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80" alt="Mango Lassi">
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__title">Mango Lassi</h3>
+            <p class="menu-card__desc">Creamy yogurt blended with ripe Alphonso mangoes &amp; a hint of rose</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">$5.99</span>
+              <span class="menu-card__spice">Refreshing</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Guest Experiences</span>
+        <h2 class="section-title">What Our <em>Guests</em> Say</h2>
+        <p class="section-desc">Don't just take our word for it — hear from the people who dine with us.</p>
+      </div>
+
+      <div class="testimonials__slider">
+        <div class="testimonials__track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">"The butter chicken here is absolutely divine. We've been coming every month for three years, and it never disappoints. The ambiance is perfect for date night."</blockquote>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah Mitchell">
+              <div>
+                <strong>Sarah Mitchell</strong>
+                <span>Regular Guest</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">"Spice Garden catered our wedding reception and every guest raved about the food. Chef Raj and his team went above and beyond to make our day special."</blockquote>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James & Priya Sharma">
+              <div>
+                <strong>James &amp; Priya Sharma</strong>
+                <span>Wedding Clients</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">"As someone who grew up in Mumbai, I can say this is the most authentic Indian food I've found outside of India. The biryani tastes just like my grandmother's recipe."</blockquote>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Anita Desai">
+              <div>
+                <strong>Anita Desai</strong>
+                <span>Food Critic</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">"Impeccable service, stunning presentation, and flavors that transport you straight to Delhi. The tandoori platter is a must-try for first-time visitors."</blockquote>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Michael Chen">
+              <div>
+                <strong>Michael Chen</strong>
+                <span>Local Food Blogger</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials__controls">
+          <button class="testimonials__btn" id="prevTestimonial" aria-label="Previous testimonial">←</button>
+          <div class="testimonials__dots" id="testimonialDots"></div>
+          <button class="testimonials__btn" id="nextTestimonial" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery section section--dark" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Visual Feast</span>
+        <h2 class="section-title">Our <em>Gallery</em></h2>
+        <p class="section-desc">A glimpse into the Spice Garden experience — from our kitchen to your table.</p>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--large reveal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Restaurant dining area">
+          <div class="gallery__overlay">
+            <span>Dining Room</span>
+          </div>
+        </div>
+        <div class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80" alt="Chef at work">
+          <div class="gallery__overlay">
+            <span>Our Kitchen</span>
+          </div>
+        </div>
+        <div class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Signature curry dish">
+          <div class="gallery__overlay">
+            <span>Signature Dishes</span>
+          </div>
+        </div>
+        <div class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500&q=80" alt="Bar area">
+          <div class="gallery__overlay">
+            <span>Bar &amp; Lounge</span>
+          </div>
+        </div>
+        <div class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&q=80" alt="Plated gourmet dish">
+          <div class="gallery__overlay">
+            <span>Fine Plating</span>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--wide reveal">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800&q=80" alt="Private dining event">
+          <div class="gallery__overlay">
+            <span>Private Events</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info reveal-left">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Visit <em>Spice Garden</em></h2>
+          <p class="contact__text">We'd love to welcome you. Reserve your table, inquire about catering, or simply say hello.</p>
+
+          <ul class="contact__details">
+            <li>
+              <span class="contact__icon">📍</span>
+              <div>
+                <strong>Address</strong>
+                <p>742 Spice Lane, Downtown<br>San Francisco, CA 94102</p>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <p><a href="tel:+14155551234">(415) 555-1234</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:hello@spicegarden.com">hello@spicegarden.com</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon">🕐</span>
+              <div>
+                <strong>Hours</strong>
+                <p>Mon – Thu: 11:30 AM – 10:00 PM<br>Fri – Sat: 11:30 AM – 11:00 PM<br>Sun: 12:00 PM – 9:00 PM</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal-right" id="contactForm" novalidate>
+          <h3 class="contact__form-title">Send Us a Message</h3>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a topic</option>
+              <option value="reservation">Table Reservation</option>
+              <option value="catering">Catering Inquiry</option>
+              <option value="feedback">Feedback</option>
+              <option value="other">Other</option>
+            </select>
+            <span class="form-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help..." required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form-success" id="formSuccess" hidden>Thank you! Your message has been sent. We'll be in touch soon.</p>
+        </form>
+      </div>
+
+      <div class="map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.097715812!2d-122.419415484681!3d37.774929779759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Spice Garden location on Google Maps">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo">
+            <span class="logo-icon">🌿</span>
+            <span class="logo-text">Spice <em>Garden</em></span>
+          </a>
+          <p class="footer__tagline">Authentic Indian cuisine crafted with love, served with warmth.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="#" aria-label="Yelp">Yelp</a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#contact">Dine-In</a></li>
+            <li><a href="#contact">Takeout</a></li>
+            <li><a href="#contact">Catering</a></li>
+            <li><a href="#contact">Private Events</a></li>
+            <li><a href="#contact">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for exclusive offers and seasonal menu updates.</p>
+          <form class="footer__subscribe" id="subscribeForm">
+            <input type="email" placeholder="Your email address" required aria-label="Email for newsletter">
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Spice Garden. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
